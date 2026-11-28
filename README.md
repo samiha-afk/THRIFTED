@@ -43,8 +43,7 @@ This project was developed as a UI/UX competition concept. The design decisions 
 
 - Figma
 
-Wireframe -
-https://www.figma.com/design/D6itoiDrZKBUXw3scOf6rc/Untitled?node-id=0-1&p=f&t=Ke77zJDPAgGY42tB-0
+https://www.figma.com/design/SCS8ROZv0W03lgSDhdSH89/Untitled?node-id=0-1&p=f&t=SxpVLhRRW5E9o3U4-0
 
 ## Project Presentation
 
