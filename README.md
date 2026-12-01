@@ -1,10 +1,10 @@
-# THRIFTED — UI/UX Case Study
+# AGAINST — UI/UX Case Study for online thrift shopping
 
 A second-hand marketplace concept designed around product discovery and a simplified shopping experience.
 
 ## Overview
 
-THRIFTED is a UI/UX competition project exploring a marketplace for second-hand products. The concept focuses on browsing, product discovery, product information and a simplified purchasing flow.
+AGAINST is a UI/UX competition project exploring a marketplace for second-hand products. The concept focuses on browsing, product discovery, product information and a simplified purchasing flow.
 
 ## Design Goals
 
@@ -20,6 +20,7 @@ THRIFTED is a UI/UX competition project exploring a marketplace for second-hand 
 - Product details
 - Add-to-cart flow
 - Order completion
+- Selling option
 
 ## Design Decisions
 
